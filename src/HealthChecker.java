@@ -1,8 +1,9 @@
 import java.util.ArrayList;
+import java.util.List;
 
 public class HealthChecker {
-    private ArrayList<Server> servers;
+    private List<Server> servers;
     public void initialize() {
-
+        // List<String> serverIds = config
     }
 }
